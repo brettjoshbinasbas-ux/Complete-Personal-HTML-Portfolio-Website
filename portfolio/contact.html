@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | My Portfolio</title>
+    <link rel="icon" href="../assets/images/me_in_library.jpg">
+</head>
+
+<body>
+    <article id="article">
+
+        <!-- HEADER -->
+        <header id="top">
+            <h1>📧 Contact Me</h1>
+            <p>I'd love to hear from you!</p>
+            <p><em>(p.s. this is for html practices)</em></p>
+        </header>
+
+        <!-- NAVBAR -->
+        <nav id="nav">
+            <ol>
+                <!-- MAIN NAVIGATION LINKS -->
+                <li>
+                    <h4>Main Navigation Links</h4>
+                    <ul>
+                        <li>
+                            <a href="index.html">🏠 Home</a>
+                        </li>
+                        <li>
+                            <a href="about.html">❓ About</a>
+                        </li>
+                        <li>
+                            <a href="projects.html">👩‍💻 Projects</a>
+                        </li>
+                        <li>
+                            <a href="contact.html">📞 Contact</a>
+                        </li>
+                    </ul>
+                </li>
+            </ol>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+
+        <main>
+            <article>
+                <section>
+                    <hr>
+                    <h2>Send Me a Message</h2>
+                    <form action="#" method="get">
+
+                        <!-- NAME FIELD -->
+                        <label for="name">Full Name</label>
+                        <input type="text" name="name" id="name" placeholder="e.g. John Doe" required>
+                        <br><br>
+
+                        <!-- EMAIL FIELD -->
+                        <label for="email">Email Address</label>
+                        <input type="email" name="email" id="email" placeholder="e.g. johndoe@gmail.com"
+                            required>
+                        <br><br>
+
+                        <!-- SUBJECT DROPDOWN -->
+                        <label for="subject">Subject</label>
+                        <select name="subject" id="subject">
+                            <option value="">-- Select a topic --</option>
+                            <option value="question">Questions about HTML</option>
+                            <option value="project">Project collaboration</option>
+                            <option value="feedback">Website feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <br><br>
+
+                        <!-- MESSAGE TEXTAREA -->
+                        <label for="message">Message</label>
+                        <textarea name="name" id="message" placeholder="e.g. n/a" required> </textarea>
+                        <br><br>
+
+                        <!-- PREFERRED CONTACT METHOD (USING RADIO BUTTONS) -->
+                        <fieldset>
+                            <legend>Preferred contact method:</legend>
+                            <input type="radio" id="email_contact" name="contact_method" value="email">
+                            <label for="email_contact">Email</label>
+
+                            <input type="radio" id="phone_contact" name="contact_method" value="email">
+                            <label for="phone_contact">Phone</label>
+                        </fieldset>
+                        <br><br>
+
+                        <!-- SUBSCRIBE BUTTON -->
+                        <input type="checkbox" name="subscribe" id="subscribe" value="yes">
+                        <label for="subscribe">Subscribe to my Youtube Channel!</label>
+                        <br><br>
+                        <a href="https://www.youtube.com/@heyBrett676" target="_blank">heyBrett</a>
+                        <br>
+                        <iframe width="424" height="238" src="https://www.youtube.com/embed/wpNDE3qI0bo"
+                            title="Cast: OFF! - Opening Movie/Theme | Twin Engines - Jeremy Korpas" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <br><br>
+
+                        <!-- SUBMIT AND RESET BUTTONS -->
+                        <button type="submit">📤 Send Message</button>
+                        <button type="reset">🗑️ Clear Form</button>
+                    </form>
+                </section>
+
+                <hr>
+
+                <!-- CONTACT INFO ASIDE -->
+                <aside>
+                    <h2>Other Ways to Reach Me</h2>
+                    <ul>
+                        li>📧 Email: <a href="mailto:your.email@example.com">your.email@example.com</a></li>
+                        <li>📱 Phone: <a href="tel:+1234567890">+1 234 567 8900</a></li>
+                        <li>🐦 Twitter: <a href="https://x.com/TawagotoOffici1" target="_blank">@TawagotoOffici1 |
+                                heyBrett</a></li>
+                        <li>💻 GitHub: <a href="https://github.com/brettjoshbinasbas-ux"
+                                target="_blank">github.com/brettjoshbinasbas-ux</a></li>
+                    </ul>
+                </aside>
+
+                <!-- MAP PLACEHOLDER (IFRAME) -->
+                <section>
+                    <h2>📍 Location</h2>
+                    <p>I'm based in:</p>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d4566207.142438891!2d28.605420001842347!3d-73.77498230538491!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sph!4v1779779659904!5m2!1sen!2sph"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <p><small>📍 Antarctica (Map placeholder)</small></p>
+                </section>
+
+                <!-- FOOTER -->
+                <footer>
+                    <br>
+                    <hr>
+
+                    <p>&copy; 2026 Brett Josh B. Binasbas | Built with &hearts; using HTML5</p>
+                    <p>
+                        <a href="#top">Back to the Top</a>
+                        <strong>, </strong>
+                        <a href="mailto:your.email@example.com">Email Me</a>
+                    </p>
+                </footer>
+            </article>
+        </main>
+    </article>
+</body>
+
+</html>
